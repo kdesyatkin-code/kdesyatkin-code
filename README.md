@@ -100,3 +100,9 @@ Contacts: GitHub Issues of this profile.
 - I publish data and limitations, not only conclusions; negative results remain visible.
 - AI assistants take part in preparing these materials; decisions, authorship and conclusions are mine.
 - Correspondence with maintainers of open projects is part of professional interaction and is not presented as independent scientific verification.
+
+## Publications & Data / Публикации и данные
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739671.svg)](https://doi.org/10.5281/zenodo.24739671)
+
+> Desyatkin, K. (2026). *Independent NVIDIA DGX Spark Inference Benchmarks — Strata vs Ollama (195 measurements)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24739671 (CC BY 4.0)
